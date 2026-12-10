@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "activity_type": { "id": 2, "name": "BodyPump", "number-monitors": 2 },
+    "monitors": [
+      { "id": 2, "name": "Lurdes Dominguez", "email": "ldominguez@gmail.com", "phone": "643231414", "photo": "" },
+      { "id": 4, "name": "Lucia Rodriguez", "email": "lrodriguez@gmail.com", "phone": "643231416", "photo": "" }
+    ],
+    "date_start": "2026-12-09T10:00:00+01:00",
+    "date_end": "2026-12-09T11:30:00+01:00"
+  },
+  {
+    "id": 2,
+    "activity_type": { "id": 1, "name": "Spinning", "number-monitors": 1 },
+    "monitors": [
+      { "id": 1, "name": "Miguel Goyena", "email": "miguel_goyena@cuatrovientos.org", "phone": "643231413", "photo": "" }
+    ],
+    "date_start": "2026-12-10T10:00:00+01:00",
+    "date_end": "2026-12-10T11:30:00+01:00"
+  },
+  {
+    "id": 3,
+    "activity_type": { "id": 2, "name": "BodyPump", "number-monitors": 2 },
+    "monitors": [
+      { "id": 1, "name": "Miguel Goyena", "email": "miguel_goyena@cuatrovientos.org", "phone": "643231413", "photo": "" },
+      { "id": 4, "name": "Lucia Rodriguez", "email": "lrodriguez@gmail.com", "phone": "643231416", "photo": "" }
+    ],
+    "date_start": "2026-12-10T17:30:00+01:00",
+    "date_end": "2026-12-10T19:00:00+01:00"
+  },
+  {
+    "id": 4,
+    "activity_type": { "id": 3, "name": "Pilates", "number-monitors": 1 },
+    "monitors": [
+      { "id": 2, "name": "Lurdes Dominguez", "email": "ldominguez@gmail.com", "phone": "643231414", "photo": "" }
+    ],
+    "date_start": "2026-12-11T13:30:00+01:00",
+    "date_end": "2026-12-11T15:00:00+01:00"
+  },
+  {
+    "id": 5,
+    "activity_type": { "id": 4, "name": "Zumba", "number-monitors": 2 },
+    "monitors": [
+      { "id": 3, "name": "Joaquin Rodriguez", "email": "jrodri@hotmail.es", "phone": "643231415", "photo": "" },
+      { "id": 5, "name": "Ana Martinez", "email": "amartinez@gmail.com", "phone": "643231417", "photo": "" }
+    ],
+    "date_start": "2026-12-11T17:30:00+01:00",
+    "date_end": "2026-12-11T19:00:00+01:00"
+  }
+]
