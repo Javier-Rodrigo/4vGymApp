@@ -1,0 +1,28 @@
+@use '../../../styles/variables' as *;
+
+.menu {
+  display: flex;
+}
+
+.pestana {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 16px 0;
+  border-top: 6px solid transparent;
+  color: $gris-oscuro;
+  font-family: $fuente-titulo;
+  font-size: 28px;
+  text-decoration: none;
+}
+
+.pestana.activa {
+  color: $color-rojo;
+  border-top-color: $color-rojo;
+}
+
+.icono {
+  font-size: 56px;
+}

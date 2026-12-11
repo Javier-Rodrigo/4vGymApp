@@ -12,6 +12,7 @@ export class ActivityTypeService {
 
   constructor(private http: HttpClient) { }
 
+  // GET /activity-types
   listarTiposActividad(): Observable<ActivityType[]> {
     return this.http.get<ActivityType[]>(ActivityTypeService.urlActivityTypes);
   }

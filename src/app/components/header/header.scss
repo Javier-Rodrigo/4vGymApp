@@ -1,0 +1,25 @@
+@use '../../../styles/variables' as *;
+
+.cabecera {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 110px;
+  background-color: $gris-claro;
+}
+
+.logo {
+  position: absolute;
+  left: 40px;
+  font-size: 80px;
+  color: $color-rojo;
+  transform: rotate(90deg);
+}
+
+.titulo {
+  margin: 0;
+  font-size: 56px;
+  font-weight: 400;
+  color: $color-rojo;
+}

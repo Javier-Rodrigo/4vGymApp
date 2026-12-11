@@ -12,18 +12,22 @@ export class MonitorService {
 
   constructor(private http: HttpClient) { }
 
+  // GET /monitors
   listarMonitores(): Observable<Monitor[]> {
     return this.http.get<Monitor[]>(MonitorService.urlMonitors);
   }
 
+  // POST /monitors
   anadirMonitor(monitor: Monitor): Observable<Monitor> {
     return this.http.post<Monitor>(MonitorService.urlMonitors, monitor);
   }
 
+  // PUT /monitors/:monitorId
   editarMonitor(monitor: Monitor): Observable<Monitor> {
     return this.http.put<Monitor>(`${MonitorService.urlMonitors}/${monitor.id}`, monitor);
   }
 
+  // DELETE /monitors/:monitorId
   borrarMonitor(id: number): Observable<any> {
     return this.http.delete(`${MonitorService.urlMonitors}/${id}`);
   }

@@ -13,18 +13,22 @@ export class ActivityService {
 
   constructor(private http: HttpClient) { }
 
+  // GET /activities?date=dd-MM-yyyy
   listarActividades(fecha: string): Observable<Activity[]> {
     return this.http.get<Activity[]>(ActivityService.urlActivities, { params: { date: fecha } });
   }
 
+  // POST /activities
   anadirActividad(actividad: ActivityNew): Observable<Activity> {
     return this.http.post<Activity>(ActivityService.urlActivities, actividad);
   }
 
+  // PUT /activities/:activityId
   editarActividad(id: number, actividad: ActivityNew): Observable<Activity> {
     return this.http.put<Activity>(`${ActivityService.urlActivities}/${id}`, actividad);
   }
 
+  // DELETE /activities/:activityId
   borrarActividad(id: number): Observable<any> {
     return this.http.delete(`${ActivityService.urlActivities}/${id}`);
   }
