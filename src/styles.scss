@@ -1,8 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
-$color-rojo: #D25B5B;
-$gris-claro: #D9D9D9;
-$color-verde: #2B7D3D;
-$gris-oscuro: #6B6B6B;
-$fuente-titulo: 'Robot Mono';
-$fuente-textos: 'Inter';
+@use 'styles/variables' as *;
+
+body {
+  font-family: $fuente-textos;
+}
+
+h1 {
+  font-family: $fuente-titulo;
+}
 

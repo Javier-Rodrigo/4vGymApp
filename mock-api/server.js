@@ -10,8 +10,6 @@ app.use('/activity-types', require('./routes/activity-types'));
 app.use('/monitors', require('./routes/monitors'));
 app.use('/activities', require('./routes/activities'));
 
-
-
 app.get('/', (req, res) => {
   res.send('Mock API corriendo dentro del proyecto Angular 🚀');
 });
