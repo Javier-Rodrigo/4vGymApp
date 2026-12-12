@@ -1,0 +1,38 @@
+@use '../../../styles/variables' as *;
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.monitores {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.campo {
+  width: 320px;
+  height: 42px;
+  padding: 0 20px;
+  border: 2px solid transparent;
+  border-radius: 21px;
+  outline: none;
+  background-color: $gris-fondo;
+  font-family: $fuente-textos;
+  font-size: 16px;
+
+  &:focus {
+    border-color: $color-principal;
+  }
+}
+
+.error {
+  margin: -8px 0 0;
+  font-size: 12px;
+  color: $color-principal;
+}

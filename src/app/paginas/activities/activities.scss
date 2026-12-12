@@ -1,0 +1,39 @@
+@use '../../../styles/variables' as *;
+
+.actividades {
+  position: relative;
+  padding: 30px 20px;
+}
+
+.calendario {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  padding: 8px 12px;
+  border: 1px solid $gris-claro;
+  border-radius: 6px;
+  background-color: white;
+  font-family: $fuente-textos;
+  font-size: 14px;
+}
+
+.dia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.fecha {
+  margin: 0;
+  font-family: $fuente-titulo;
+  font-size: 28px;
+  font-weight: 400;
+  color: $color-principal;
+}
+
+.bloques {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

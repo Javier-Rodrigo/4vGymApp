@@ -1,9 +1,9 @@
-<article class="card">
+<div class="card">
   <div class="acciones">
-    <button type="button" class="accion" title="Borrar" (click)="borrar.emit()">
+    <button type="button" class="accion" (click)="borrar.emit()">
       <span class="material-symbols-outlined">delete</span>
     </button>
-    <button type="button" class="accion" title="Editar" (click)="editar.emit()">
+    <button type="button" class="accion" (click)="editar.emit()">
       <span class="material-symbols-outlined">edit</span>
     </button>
   </div>
@@ -14,7 +14,7 @@
     <span class="material-symbols-outlined icono">person</span>
   }
 
-  <p class="nombre">{{ monitor().name }}</p>
+  <p>{{ monitor().name }}</p>
   <p>{{ monitor().email }}</p>
   <p>{{ monitor().phone }}</p>
-</article>
+</div>

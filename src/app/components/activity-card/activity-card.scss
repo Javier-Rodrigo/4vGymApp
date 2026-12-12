@@ -1,0 +1,101 @@
+@use '../../../styles/variables' as *;
+
+.bloque {
+  display: flex;
+  gap: 20px;
+}
+
+.horas {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 60px;
+  font-size: 20px;
+
+  span + span {
+    font-size: 16px;
+    color: $gris-oscuro;
+  }
+}
+
+.card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 440px;
+  height: 100px;
+  padding: 0 50px 0 20px;
+  box-sizing: border-box;
+  border: 1px solid $gris-claro;
+  border-left: 6px solid $color-principal;
+  background-color: white;
+}
+
+.monitores {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+}
+
+.tipo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: $color-principal;
+}
+
+.icono-tipo {
+  font-size: 48px;
+}
+
+.acciones {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.accion {
+  padding: 0;
+  border: none;
+  background: none;
+  color: $gris-oscuro;
+  cursor: pointer;
+
+  &:hover {
+    color: $color-principal;
+  }
+}
+
+.libre {
+  justify-content: center;
+  padding: 0;
+  border: 2px dashed $color-verde;
+  background-color: rgba($color-verde, 0.08);
+}
+
+.libre-texto {
+  font-size: 22px;
+  font-weight: 600;
+  color: $color-verde;
+}
+
+.anadir {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: $color-verde;
+
+  &:hover {
+    color: $color-verde;
+  }
+
+  span {
+    font-size: 36px;
+  }
+}

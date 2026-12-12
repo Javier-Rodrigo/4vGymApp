@@ -1,1 +1,31 @@
-<p>activities works!</p>
+<section class="actividades">
+  <input #calendario type="date" class="calendario" [value]="fechaInput()" (change)="elegirFecha(calendario.value)">
+
+  <div class="dia">
+    <app-flechas (anterior)="cambiarDia(-1)" (siguiente)="cambiarDia(1)">
+      <h2 class="fecha">{{ fechaTexto() }}</h2>
+    </app-flechas>
+
+    <div class="bloques">
+      @for (bloque of bloques(); track bloque.franja.inicio) {
+        <app-activity-card
+          [franja]="bloque.franja"
+          [actividad]="bloque.actividad"
+          (crear)="abrirNueva(bloque.franja)"
+          (editar)="abrirEditar(bloque.franja, bloque.actividad!)"
+          (borrar)="borrar(bloque.actividad!)" />
+      }
+    </div>
+  </div>
+</section>
+
+@if (formularioAbierto()) {
+  <app-modal>
+    <app-activity-form
+      [actividad]="actividadEditando()"
+      [tipos]="tipos()"
+      [monitores]="monitores()"
+      (guardar)="guardar($event)"
+      (cancelar)="cerrarFormulario()" />
+  </app-modal>
+}

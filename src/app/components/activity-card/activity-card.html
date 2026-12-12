@@ -1,0 +1,37 @@
+<div class="bloque">
+  <div class="horas">
+    <span>{{ franja().inicio }}</span>
+    <span>{{ franja().fin }}</span>
+  </div>
+
+  @if (actividad(); as act) {
+    <div class="card">
+      <div class="monitores">
+        @for (monitor of act.monitors; track monitor.id) {
+          <app-avatar-monitor [monitor]="monitor" />
+        }
+      </div>
+
+      <div class="tipo">
+        <span class="material-symbols-outlined icono-tipo">{{ icono(act.activity_type.name) }}</span>
+        <span>{{ act.activity_type.name }}</span>
+      </div>
+
+      <div class="acciones">
+        <button type="button" class="accion" (click)="borrar.emit()">
+          <span class="material-symbols-outlined">delete</span>
+        </button>
+        <button type="button" class="accion" (click)="editar.emit()">
+          <span class="material-symbols-outlined">edit</span>
+        </button>
+      </div>
+    </div>
+  } @else {
+    <div class="card libre">
+      <span class="libre-texto">FREE</span>
+      <button type="button" class="accion anadir" (click)="crear.emit()">
+        <span class="material-symbols-outlined">add</span>
+      </button>
+    </div>
+  }
+</div>

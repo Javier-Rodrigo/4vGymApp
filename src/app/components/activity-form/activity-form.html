@@ -1,0 +1,30 @@
+<form class="formulario" [formGroup]="activityForm">
+  <select class="campo" formControlName="tipo">
+    <option [ngValue]="null" disabled>Tipo Actividad</option>
+    @for (tipo of tipos(); track tipo.id) {
+      <option [ngValue]="tipo.id">{{ tipo.name }}</option>
+    }
+  </select>
+  @if (tipo.invalid && tipo.touched) {
+    <p class="error">Elige un tipo de actividad</p>
+  }
+
+  <div class="monitores" formArrayName="monitores">
+    @for (control of monitoresArray.controls; track control) {
+      <select class="campo" [formControlName]="$index">
+        <option [ngValue]="null" disabled>Monitor {{ $index + 1 }}</option>
+        @for (monitor of monitores(); track monitor.id) {
+          <option [ngValue]="monitor.id">{{ monitor.name }}</option>
+        }
+      </select>
+      @if (control.invalid && control.touched) {
+        <p class="error">Elige el monitor {{ $index + 1 }}</p>
+      }
+    }
+  </div>
+  @if (monitoresRepetidos()) {
+    <p class="error">No se puede repetir el mismo monitor</p>
+  }
+
+  <app-botones-formulario (aceptar)="enviar()" (cancelar)="cancelar.emit()" />
+</form>
