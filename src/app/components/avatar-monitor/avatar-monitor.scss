@@ -1,0 +1,23 @@
+@use '../../../styles/variables' as *;
+
+.avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: $color-principal;
+}
+
+.icono {
+  font-size: 56px;
+}
+
+.foto {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nombre {
+  font-size: 12px;
+}

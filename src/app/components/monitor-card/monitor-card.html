@@ -1,0 +1,20 @@
+<article class="card">
+  <div class="acciones">
+    <button type="button" class="accion" title="Borrar" (click)="borrar.emit()">
+      <span class="material-symbols-outlined">delete</span>
+    </button>
+    <button type="button" class="accion" title="Editar" (click)="editar.emit()">
+      <span class="material-symbols-outlined">edit</span>
+    </button>
+  </div>
+
+  @if (monitor().photo) {
+    <img class="foto" [src]="monitor().photo" [alt]="monitor().name">
+  } @else {
+    <span class="material-symbols-outlined icono">person</span>
+  }
+
+  <p class="nombre">{{ monitor().name }}</p>
+  <p>{{ monitor().email }}</p>
+  <p>{{ monitor().phone }}</p>
+</article>

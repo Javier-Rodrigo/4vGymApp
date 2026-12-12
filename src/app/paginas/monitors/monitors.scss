@@ -1,0 +1,52 @@
+@use '../../../styles/variables' as *;
+
+.monitores {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 30px 20px;
+}
+
+.barra {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.nuevo {
+  position: absolute;
+  top: -6px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: $color-principal;
+  color: white;
+  box-shadow: $sombra;
+  cursor: pointer;
+  transition: transform 0.2s;
+
+  span {
+    font-size: 40px;
+  }
+
+  &:hover {
+    transform: scale(1.08);
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 28px;
+  min-height: 220px;
+  align-items: center;
+}
+
+.vacio {
+  color: $gris-oscuro;
+}

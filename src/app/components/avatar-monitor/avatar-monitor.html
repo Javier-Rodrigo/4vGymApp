@@ -1,0 +1,8 @@
+<div class="avatar">
+  @if (monitor().photo) {
+    <img class="foto" [src]="monitor().photo" [alt]="monitor">
+  } @else {
+    <span class="material-symbols-outlined icono">person</span>
+  }
+  <span class="nombre">{{ monitor().name }}</span>
+</div>

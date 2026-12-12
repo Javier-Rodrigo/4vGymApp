@@ -1,0 +1,30 @@
+<form class="formulario" [formGroup]="monitorForm">
+  <div class="cabecera-form">
+    <span class="material-symbols-outlined icono">person</span>
+    @if (!monitor()) {
+      <span class="material-symbols-outlined mas">add</span>
+    }
+  </div>
+
+  <input type="text" class="campo" formControlName="name" placeholder="Nombre">
+  @if (name?.invalid && name?.touched) {
+    <p class="error">El nombre es obligatorio</p>
+  }
+
+  <input type="email" class="campo" formControlName="email" placeholder="Email">
+  @if (email?.invalid && email?.touched) {
+    @if (email?.hasError('required')) {
+      <p class="error">El email es obligatorio</p>
+    }
+    @if (email?.hasError('email')) {
+      <p class="error">El formato del email no es correcto</p>
+    }
+  }
+
+  <input type="tel" class="campo" formControlName="phone" placeholder="Telefono">
+  @if (phone?.invalid && phone?.touched) {
+    <p class="error">El teléfono es obligatorio</p>
+  }
+
+  <app-botones-formulario (aceptar)="enviar()" (cancelar)="cancelar.emit()" />
+</form>

@@ -1,0 +1,37 @@
+@use '../../../styles/variables' as *;
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.boton {
+  padding: 10px 36px;
+  border: 2px solid $color-principal;
+  border-radius: 22px;
+  background-color: $color-principal;
+  color: white;
+  font-family: $fuente-textos;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: filter 0.2s, background-color 0.2s;
+
+  &:hover {
+    filter: brightness(0.9);
+  }
+
+  // CANCELAR, con borde y sin relleno
+  & + & {
+    background-color: white;
+    color: $color-principal;
+
+    &:hover {
+      filter: none;
+      background-color: $color-suave;
+    }
+  }
+}

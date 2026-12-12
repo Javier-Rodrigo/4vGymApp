@@ -1,1 +1,25 @@
-<p>monitors works!</p>
+<section class="monitores">
+  <div class="barra">
+    <app-buscador (buscar)="buscar($event)" />
+
+    <button type="button" class="nuevo" title="Nuevo monitor" (click)="abrirNuevo()">
+      <span class="material-symbols-outlined">add</span>
+    </button>
+  </div>
+
+  <app-flechas (anterior)="anterior()" (siguiente)="siguiente()">
+    <div class="cards">
+      @for (monitor of visibles(); track monitor.id) {
+        <app-monitor-card [monitor]="monitor" (editar)="abrirEditar(monitor)" (borrar)="borrar(monitor)" />
+      } @empty {
+        <p class="vacio">No hay monitores</p>
+      }
+    </div>
+  </app-flechas>
+</section>
+
+@if (formularioAbierto()) {
+  <app-modal>
+    <app-monitor-form [monitor]="monitorEditando()" (guardar)="guardar($event)" (cancelar)="cerrarFormulario()" />
+  </app-modal>
+}

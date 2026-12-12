@@ -1,0 +1,32 @@
+@use '../../../styles/variables' as *;
+
+.flechas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.flecha {
+  display: flex;
+  padding: 6px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: $color-principal;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  span {
+    font-size: 44px;
+  }
+
+  &:hover {
+    background-color: $color-suave;
+  }
+}
+
+.contenido {
+  display: flex;
+  justify-content: center;
+}
